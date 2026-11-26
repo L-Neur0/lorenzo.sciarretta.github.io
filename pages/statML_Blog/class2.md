@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog2
 title: Classification
+description: "Classification notes: logistic regression, generative classifiers (LDA, QDA, naive Bayes) and evaluating classifiers with ROC curves."
 ---
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>

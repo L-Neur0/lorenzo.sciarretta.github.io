@@ -2,6 +2,7 @@
 layout: note
 permalink: /rl_pomdp
 title: Partially Observed Markov Decision Processes
+description: "Partially observable MDPs (POMDPs): belief states, the Bayesian belief update, and reducing a POMDP to a belief-state MDP."
 ---
 <script>
   MathJax = {

@@ -2,6 +2,7 @@
 layout: note
 permalink: /rl_mdp
 title: Markov Decision Processes
+description: "Markov decision processes explained: policies, value functions, the Bellman expectation and optimality equations, policy iteration and value iteration."
 ---
 <script>
   MathJax = {

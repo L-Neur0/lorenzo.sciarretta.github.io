@@ -1,6 +1,21 @@
 title: Lorenzo Sciarretta
+tagline: AI/ML Researcher · LLMs & Multi-Agent Systems
 email: lorenzo.sciarretta [at] unisg [dot] ch
-description: AI/ML researcher at ETH Zürich and HSG. Multi-LLM agents, weight-space learning, deep learning.
+description: >-
+  Lorenzo Sciarretta, AI/ML researcher at ETH Zürich and HSG. Research on large
+  language models (LLMs), multi-LLM agents, cooperative AI, post-training and
+  weight-space learning; projects in machine learning and software engineering.
+url: "https://lorenzosciarretta.com"
+baseurl: ""
+lang: en_US
+author:
+  name: Lorenzo Sciarretta
+  url: "https://lorenzosciarretta.com"
+social:
+  name: Lorenzo Sciarretta
+  links:
+    - https://github.com/L-Neur0
+    - https://www.linkedin.com/in/lorenzo-sciarretta-026623218
 
 plugins:
   - jekyll-sitemap
@@ -8,13 +23,16 @@ plugins:
   - jemoji
 
 exclude:
-  - preview.html
   - README.md
   - Gemfile
   - Gemfile.lock
 
 # Each note links back to the index of its track.
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/profile_pic.jpg
   - scope:
       path: pages/Reinforcement_Learning_notes
     values:

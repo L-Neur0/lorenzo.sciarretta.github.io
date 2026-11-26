@@ -2,6 +2,7 @@
 layout: note
 permalink: /rl_hmm
 title: Hidden Markov Models
+description: "Hidden Markov models: hidden states, emissions, inference, and how HMMs connect to POMDPs in reinforcement learning."
 ---
 <script>
   MathJax = {

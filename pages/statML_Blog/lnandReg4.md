@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog4
 title: Model selection and regularisation
+description: "Model selection and regularisation: subset selection, selection criteria (AIC, BIC, adjusted R²), ridge regression and the lasso."
 ---
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
 

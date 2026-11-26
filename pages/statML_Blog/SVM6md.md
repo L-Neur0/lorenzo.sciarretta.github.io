@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog6
 title: Support vector machines
+description: "Support vector machines: optimal separating hyperplane, support vector classifier, kernels, multi-class SVMs and the link to logistic regression."
 ---
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 

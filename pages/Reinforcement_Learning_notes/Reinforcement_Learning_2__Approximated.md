@@ -2,6 +2,7 @@
 layout: note
 permalink: /rl_approx
 title: RL with Function Approximation
+description: "Deep RL with function approximation: DQN and Double DQN, policy gradients, REINFORCE, actor-critic, TRPO, PPO, DDPG and SAC."
 ---
 <script>
   MathJax = {

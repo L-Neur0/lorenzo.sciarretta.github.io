@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog1
 title: Linear regression
+description: "Linear regression notes: simple and multiple regression, assessing the model, prediction vs confidence intervals, categorical and correlated predictors."
 ---
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
 

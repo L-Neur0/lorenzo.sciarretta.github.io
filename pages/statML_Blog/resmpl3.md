@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog3
 title: Resampling
+description: "Resampling methods: validation sets, leave-one-out and k-fold cross-validation, and the bootstrap."
 ---
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
 

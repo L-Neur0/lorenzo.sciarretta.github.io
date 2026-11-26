@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog5
 title: Dimension reduction
+description: "Dimension reduction methods for regression: principal components regression (PCR) and partial least squares (PLS)."
 ---
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
 

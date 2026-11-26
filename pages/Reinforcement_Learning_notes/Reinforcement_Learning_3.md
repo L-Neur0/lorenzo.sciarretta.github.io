@@ -2,6 +2,7 @@
 layout: note
 permalink: /rl_3
 title: Model-Based Approximate RL
+description: "Model-based reinforcement learning: planning, model-predictive control (MPC), learning dynamics models, Thompson sampling and optimism."
 ---
 <script>
   MathJax = {

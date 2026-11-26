@@ -2,6 +2,7 @@
 layout: writing_page
 permalink: /rl_index
 title: Reinforcement learning notes
+description: "Reinforcement learning notes in six chapters: MDPs, POMDPs, HMMs, tabular RL, deep RL with function approximation, and model-based RL."
 ---
 
 <h1>Reinforcement learning notes</h1>

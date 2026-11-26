@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog7
 title: Unsupervised learning
+description: "Unsupervised learning notes: principal components analysis (PCA), k-means and hierarchical clustering."
 ---
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 

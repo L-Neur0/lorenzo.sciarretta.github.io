@@ -2,6 +2,7 @@
 layout: writing_page
 permalink: /stat_ml
 title: Statistical ML notes
+description: "Statistical machine learning notes in eight parts: regression, classification, resampling, regularisation, dimension reduction, SVMs, unsupervised and deep learning."
 ---
 
 <h1>Statistical ML notes</h1>

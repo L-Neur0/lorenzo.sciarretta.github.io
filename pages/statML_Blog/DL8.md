@@ -2,6 +2,7 @@
 layout: note
 permalink: /blog8
 title: Deep learning
+description: "Deep learning fundamentals: single and multilayer neural networks, fitting a network, and backpropagation."
 ---
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 # Deep Learning

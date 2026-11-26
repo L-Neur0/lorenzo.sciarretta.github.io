@@ -2,6 +2,7 @@
 layout: note
 permalink: /rl_tabular
 title: Reinforcement Learning — Tabular
+description: "Tabular reinforcement learning: model-based vs model-free, exploration vs exploitation, ε-greedy, Rmax, TD-learning, SARSA and Q-learning."
 ---
 <script>
   MathJax = {
