@@ -7,6 +7,8 @@ description: "Research by Lorenzo Sciarretta on LLMs, multi-agent LLM systems, c
 
 <h1>Research</h1>
 
+<h2>Research experience</h2>
+
 <ul class="entries">
   <li>
     <span class="when">2026–now</span>
@@ -28,9 +30,9 @@ description: "Research by Lorenzo Sciarretta on LLMs, multi-agent LLM systems, c
 
 <h2>Academic service</h2>
 
-<ul class="entries">
-  <li>
-    <span class="when">2027</span>
-    <span><span class="what">Reviewer</span><span class="detail"><a href="https://aistats.org/aistats2027/">AISTATS 2027</a>, <a href="https://2027.ieeeicassp.org/">ICASSP 2027</a></span></span>
-  </li>
+<h3>Reviewer</h3>
+
+<ul>
+  <li><a href="https://aistats.org/aistats2027/">AISTATS 2027</a></li>
+  <li><a href="https://2027.ieeeicassp.org/">ICASSP 2027</a></li>
 </ul>
