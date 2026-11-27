@@ -25,3 +25,12 @@ description: "Research by Lorenzo Sciarretta on LLMs, multi-agent LLM systems, c
     <span><a class="what" href="https://github.com/L-Neur0/Kidney_and_Kidney_tumor_segmentation_CNN">Kidney tumour segmentation</a><span class="detail">CNN pipeline for kidney and tumour segmentation on volumetric NIfTI images. NECSTLab, Politecnico di Milano.</span></span>
   </li>
 </ul>
+
+<h2>Academic service</h2>
+
+<ul class="entries">
+  <li>
+    <span class="when">2027</span>
+    <span><span class="what">Reviewer</span><span class="detail">AISTATS 2027 (International Conference on Artificial Intelligence and Statistics) and ICASSP 2027 (IEEE International Conference on Acoustics, Speech and Signal Processing).</span></span>
+  </li>
+</ul>
