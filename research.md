@@ -31,6 +31,6 @@ description: "Research by Lorenzo Sciarretta on LLMs, multi-agent LLM systems, c
 <ul class="entries">
   <li>
     <span class="when">2027</span>
-    <span><span class="what">Reviewer</span><span class="detail">AISTATS 2027 (International Conference on Artificial Intelligence and Statistics) and ICASSP 2027 (IEEE International Conference on Acoustics, Speech and Signal Processing).</span></span>
+    <span><span class="what">Reviewer</span><span class="detail">AISTATS 2027, ICASSP 2027</span></span>
   </li>
 </ul>
