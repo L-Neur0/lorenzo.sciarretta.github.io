@@ -30,32 +30,26 @@ seo:
   </aside>
 </div>
 
-<h2>Focus</h2>
+<h2>Publications</h2>
+{% include publications.html %}
+
+<h2>Experience</h2>
+
+<h3>Research</h3>
+{% include experience-research.html %}
+<h3>Industry</h3>
+{% include experience-industry.html %}
+
+<h2>Grants</h2>
 <ul class="entries">
-  <li>
-    <span class="when">2026–now</span>
-    <span><span class="what">Research on multi-LLM agents</span><span class="detail">DISCO Lab, ETH Zürich</span></span>
-  </li>
   <li>
     <span class="when">2026</span>
     <span><span class="what">Compute grant <a href="https://www.swiss-ai.org/">SwissAI</a>, student contributor</span><span class="detail">16,000 GH200 GPU-hours on CSCS Alps</span></span>
   </li>
-  <li>
-    <span class="when">2025</span>
-    <span><span class="what">Weight-space learning</span><span class="detail">AI/ML Lab, HSG, with Prof. Damian Borth</span></span>
-  </li>
-  <li>
-    <span class="when">2025</span>
-    <span><span class="what">Research assistant</span><span class="detail">ETH AI Center / INI, with Prof. Shih-Chii Liu</span></span>
-  </li>
 </ul>
 
-<h2>Selected work</h2>
+<h2>Selected projects</h2>
 <ul class="entries">
-  <li>
-    <span class="when">2025</span>
-    <span><a class="what" href="{{ '/research/sane-moe/' | relative_url }}">SANE-MoE</a><span class="detail">Expert routing for reconstructing and generating neural network weights.</span></span>
-  </li>
   <li>
     <span class="when">2026</span>
     <span><a class="what" href="{{ '/projects/alphagomoku/' | relative_url }}">AlphaGOmoku</a><span class="detail">Self-playing Gomoku agent in the style of AlphaZero, vibe-coded in a weekend with Gemini CLI.</span></span>
@@ -70,10 +64,3 @@ seo:
 <h2>Notes</h2>
 <p>Notes condensed from coursework and reading:</p>
 {% include notes-tracks.html %}
-
-<h2>Skills</h2>
-<p><strong>Deep learning:</strong> PyTorch, Transformers, CNNs, mixture of experts, learning theory.<br>
-<strong>Generative AI:</strong> fine-tuning, RAG, prompt engineering, LangChain.<br>
-<strong>Cloud and deployment:</strong> Azure, Docker, Podman.<br>
-<strong>Databases:</strong> SQL, relational databases.<br>
-<strong>Languages:</strong> Python, Java, R, Julia, C.</p>
